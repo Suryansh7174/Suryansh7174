@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148" role="img" aria-label="CyberSafe-Teen-Edition: Gamified teen cybersecurity web hub">
+  <rect x="1" y="1" width="878" height="146" rx="10" fill="#0d1117" stroke="#21262d"/>
+  <rect x="1" y="1" width="5" height="146" rx="2" fill="#c9a66b"/>
+
+  <!-- Shield motif on right -->
+  <g transform="translate(718, 22)" opacity="0.95">
+    <path d="M58 6 L104 22 L104 54 C104 78 82 94 58 102 C34 94 12 78 12 54 L12 22 Z" fill="#10151f" stroke="#c9a66b" stroke-width="1.5"/>
+    <path d="M58 20 L90 31 L90 52 C90 69 75 81 58 87 C41 81 26 69 26 52 L26 31 Z" fill="#0d1117" stroke="#21262d"/>
+    <polyline points="43,53 53,64 74,41" fill="none" stroke="#9b1c1c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="28" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#c9a66b" letter-spacing="1.6">PILLAR 03 // APPLIED CYBER SAFETY</text>
+  <text x="28" y="62" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">CyberSafe: Teen Edition</text>
+  <text x="28" y="88" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13.5" fill="#94a3b8">Gamified web hub teaching teens scam detection, password hygiene, and safer online habits</text>
+  <text x="28" y="106" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13.5" fill="#94a3b8">with interactive missions, Recharts progress tracking, and optional Gemini AI checks.</text>
+
+  <g transform="translate(28, 120)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
+    <rect x="0" y="-12" width="88" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="44" y="2" text-anchor="middle" fill="#e5e7eb">REACT 19</text>
+    <rect x="96" y="-12" width="102" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="147" y="2" text-anchor="middle" fill="#c9a66b">CI PASSING</text>
+    <rect x="206" y="-12" width="138" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="275" y="2" text-anchor="middle" fill="#94a3b8">TS · TAILWIND</text>
+    <rect x="352" y="-12" width="136" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="420" y="2" text-anchor="middle" fill="#94a3b8">LIVE ON VERCEL</text>
+    <text x="646" y="2" text-anchor="end" fill="#c9a66b" font-weight="700">OPEN REPO -&gt;</text>
+  </g>
+</svg>

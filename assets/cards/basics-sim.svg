@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148" role="img" aria-label="basics-evacuation-simulator: Deterministic multi-hazard evacuation engine">
+  <rect x="1" y="1" width="878" height="146" rx="10" fill="#0d1117" stroke="#21262d"/>
+  <rect x="1" y="1" width="5" height="146" rx="2" fill="#9b1c1c"/>
+
+  <!-- Grid + Dijkstra path motif on right -->
+  <g transform="translate(700, 24)" opacity="0.95">
+    <rect x="16" y="6" width="120" height="88" rx="6" fill="#10151f" stroke="#21262d"/>
+    <g stroke="#1e2532" stroke-width="1">
+      <line x1="40" y1="6" x2="40" y2="94"/><line x1="64" y1="6" x2="64" y2="94"/><line x1="88" y1="6" x2="88" y2="94"/><line x1="112" y1="6" x2="112" y2="94"/>
+      <line x1="16" y1="28" x2="136" y2="28"/><line x1="16" y1="50" x2="136" y2="50"/><line x1="16" y1="72" x2="136" y2="72"/>
+    </g>
+    <!-- Hazard zone -->
+    <rect x="64" y="50" width="24" height="22" fill="#9b1c1c" opacity="0.6"/>
+    <rect x="88" y="50" width="24" height="22" fill="#9b1c1c" opacity="0.35"/>
+    <!-- Dynamic detour path -->
+    <polyline points="28,83 28,39 52,39 52,17 124,17" fill="none" stroke="#c9a66b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="28" cy="83" r="4" fill="#f8fafc"/>
+    <circle cx="124" cy="17" r="4.5" fill="#c9a66b"/>
+  </g>
+
+  <text x="28" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#c9a66b" letter-spacing="1.6">PILLAR 02 // SIMULATION &amp; RESEARCH</text>
+  <text x="28" y="62" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">BASICs Evacuation Simulator</text>
+  <text x="28" y="88" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13.5" fill="#94a3b8">Deterministic fire/flood CA, periodically recomputed reverse multi-source Dijkstra routing,</text>
+  <text x="28" y="106" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13.5" fill="#94a3b8">360x240 floorplan CV importer, and audited Python survival-analysis reproducibility suite.</text>
+
+  <g transform="translate(28, 120)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
+    <rect x="0" y="-12" width="66" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="33" y="2" text-anchor="middle" fill="#c9a66b">v1.1.0</text>
+    <rect x="74" y="-12" width="108" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="128" y="2" text-anchor="middle" fill="#e5e7eb">4,200 RUNS</text>
+    <rect x="190" y="-12" width="134" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="257" y="2" text-anchor="middle" fill="#e5e7eb">16+12 TESTS PASS</text>
+    <rect x="332" y="-12" width="150" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="407" y="2" text-anchor="middle" fill="#94a3b8">SYNTHETIC BENCH</text>
+    <text x="646" y="2" text-anchor="end" fill="#c9a66b" font-weight="700">OPEN REPO -&gt;</text>
+  </g>
+</svg>

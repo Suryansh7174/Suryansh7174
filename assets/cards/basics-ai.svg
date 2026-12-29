@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148" role="img" aria-label="BASICs: Offline-first Flutter and Android assistant">
+  <rect x="1" y="1" width="878" height="146" rx="10" fill="#0d1117" stroke="#21262d"/>
+  <rect x="1" y="1" width="5" height="146" rx="2" fill="#c9a66b"/>
+
+  <!-- Chip schematic motif on right -->
+  <g transform="translate(700, 22)" opacity="0.9">
+    <rect x="28" y="18" width="96" height="68" rx="6" fill="#10151f" stroke="#c9a66b" stroke-width="1.2"/>
+    <rect x="44" y="32" width="64" height="40" rx="3" fill="#0d1117" stroke="#21262d"/>
+    <circle cx="76" cy="52" r="10" fill="none" stroke="#9b1c1c" stroke-width="1.5"/>
+    <circle cx="76" cy="52" r="3.5" fill="#c9a66b"/>
+    <g stroke="#475569" stroke-width="1.2">
+      <line x1="48" y1="6" x2="48" y2="18"/><line x1="76" y1="6" x2="76" y2="18"/><line x1="104" y1="6" x2="104" y2="18"/>
+      <line x1="48" y1="86" x2="48" y2="98"/><line x1="76" y1="86" x2="76" y2="98"/><line x1="104" y1="86" x2="104" y2="98"/>
+      <line x1="16" y1="36" x2="28" y2="36"/><line x1="16" y1="52" x2="28" y2="52"/><line x1="16" y1="68" x2="28" y2="68"/>
+      <line x1="124" y1="36" x2="136" y2="36"/><line x1="124" y1="52" x2="136" y2="52"/><line x1="124" y1="68" x2="136" y2="68"/>
+    </g>
+  </g>
+
+  <text x="28" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#c9a66b" letter-spacing="1.6">PILLAR 01 // OFFLINE &amp; ON-DEVICE AI</text>
+  <text x="28" y="62" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">BASICs - Local-First Chipset Assistant</text>
+  <text x="28" y="88" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13.5" fill="#94a3b8">Flutter/Android assistant pairing deterministic rules, BM25 study-card retrieval (30 cards),</text>
+  <text x="28" y="106" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13.5" fill="#94a3b8">and quantized 4-bit Qwen3-0.6B on LiteRT-LM with an AES/GCM Keystore vault.</text>
+
+  <g transform="translate(28, 120)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
+    <rect x="0" y="-12" width="116" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="58" y="2" text-anchor="middle" fill="#e5e7eb">29 DART TESTS</text>
+    <rect x="124" y="-12" width="102" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="175" y="2" text-anchor="middle" fill="#c9a66b">CI PASSING</text>
+    <rect x="234" y="-12" width="142" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="305" y="2" text-anchor="middle" fill="#94a3b8">FLUTTER · KOTLIN</text>
+    <rect x="384" y="-12" width="142" height="20" rx="4" fill="#10151f" stroke="#21262d"/>
+    <text x="455" y="2" text-anchor="middle" fill="#94a3b8">EMU 2.7 TOK/S</text>
+    <text x="646" y="2" text-anchor="end" fill="#c9a66b" font-weight="700">OPEN REPO -&gt;</text>
+  </g>
+</svg>

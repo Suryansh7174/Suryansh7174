@@ -135,7 +135,7 @@ def render_svg(m: dict) -> str:
             f'<rect x="{x_cursor:.1f}" y="0" width="{seg_w:.1f}" height="8" fill="{color}"/>'
         )
         x_cursor += seg_w
-        row_y = 92 + idx * 24
+        row_y = 104 + idx * 19
         lang_rows.append(
             f'<circle cx="486" cy="{row_y - 4}" r="4" fill="{color}"/>'
             f'<text x="498" y="{row_y}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#e5e7eb">{lang}</text>'
@@ -150,8 +150,8 @@ def render_svg(m: dict) -> str:
           <text x="14" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8" letter-spacing="1.4">{label}</text>
         </g>"""
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="880" height="232" viewBox="0 0 880 232" role="img" aria-label="Survey Corps Dossier Telemetry for {USER}">
-  <rect x="1" y="1" width="878" height="230" rx="10" fill="#0d1117" stroke="#21262d"/>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="880" height="252" viewBox="0 0 880 252" role="img" aria-label="Survey Corps Dossier Telemetry for {USER}">
+  <rect x="1" y="1" width="878" height="250" rx="10" fill="#0d1117" stroke="#21262d"/>
   <rect x="24" y="20" width="4" height="18" rx="1" fill="#9b1c1c"/>
   <text x="38" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#c9a66b" letter-spacing="1.8">DOSSIER TELEMETRY // @{USER.upper()}</text>
   <text x="856" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b">LIVE GITHUB METRICS</text>
@@ -159,12 +159,12 @@ def render_svg(m: dict) -> str:
 
   {tile(24, 64, "ACTIVE FLAGSHIPS", m["active_repos"])}
   {tile(226, 64, "TOTAL REPOS", m["repos"])}
-  {tile(24, 138, "COMMITS (YR)", m["commits"])}
-  {tile(226, 138, "CONTRIBUTIONS (YR)", m["contributions"])}
+  {tile(24, 148, "COMMITS (YR)", m["commits"])}
+  {tile(226, 148, "CONTRIBUTIONS (YR)", m["contributions"])}
 
-  <rect x="462" y="64" width="394" height="136" rx="6" fill="#10151f" stroke="#21262d"/>
+  <rect x="462" y="64" width="394" height="156" rx="6" fill="#10151f" stroke="#21262d"/>
   <text x="480" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#c9a66b" letter-spacing="1.5">ACTIVE STACK DISTRIBUTION</text>
-  <g transform="translate(480, 196)">
+  <g transform="translate(480, 210)">
     <rect x="0" y="-12" width="360" height="8" rx="4" fill="#161b22"/>
     <g transform="translate(0, -12)" clip-path="inset(0 round 4px)">
       {''.join(bar_segments)}
