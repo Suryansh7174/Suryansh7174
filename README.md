@@ -1,4 +1,4 @@
-<a href="https://suryansh7174.github.io/"><img src="./assets/banner.png" alt="Suryansh Kabisatpathy — Keep moving forward." width="100%" /></a>
+<a href="https://suryansh7174.github.io/"><img src="./assets/banner.png" alt="Suryansh Kabisatpathy - Keep moving forward." width="100%" /></a>
 
 <p align="center">
   <a href="https://suryansh7174.github.io/"><strong>Portfolio</strong></a> ·
@@ -9,7 +9,7 @@
 
 I’m **Suryansh Kabisatpathy**, a student builder from **India** working on offline-first AI, crowd evacuation simulators, and security tools.
 
-> *“If you win, you live. If you lose, you die. If you don’t fight, you can’t win.”* — Eren Yeager
+> *“If you win, you live. If you lose, you die. If you don’t fight, you can’t win.”* - Eren Yeager
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -21,7 +21,7 @@ I’m **Suryansh Kabisatpathy**, a student builder from **India** working on off
 
 <a href="https://github.com/Suryansh7174/CyberSafe-Teen-Edition"><img src="./assets/icons/shield.svg" width="22" height="22" align="absmiddle" alt="" /> <strong>CyberSafe: Teen Edition</strong></a> · Gamified teen security hub with Gemini AI scam detection and password auditing ([live app](https://cyber-safe-teen-edition.vercel.app)).
 
-<a href="https://github.com/Suryansh7174/project_pi"><img src="./assets/icons/pi.svg" width="22" height="22" align="absmiddle" alt="" /> <strong>PROJECT: π — The Vedic Rift</strong></a> · Seven-chapter sci-fi story turning Vedic Mathematics sutras into interactive puzzles ([play online](https://suryansh7174.github.io/project_pi/)).
+<a href="https://github.com/Suryansh7174/project_pi"><img src="./assets/icons/pi.svg" width="22" height="22" align="absmiddle" alt="" /> <strong>PROJECT: π - The Vedic Rift</strong></a> · Seven-chapter sci-fi story turning Vedic Mathematics sutras into interactive puzzles ([play online](https://suryansh7174.github.io/project_pi/)).
 
 <details open>
 <summary><code>~/collaborations</code> &nbsp; <strong>Team &amp; hackathon builds with Team Lead <a href="https://github.com/Stormynubee">@Stormynubee</a></strong></summary>
@@ -31,10 +31,6 @@ I’m **Suryansh Kabisatpathy**, a student builder from **India** working on off
 <a href="https://github.com/Stormynubee/Margi"><img src="./assets/icons/road.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>Margi</strong></a> · Offline-first Golden Hour highway co-pilot via QR handoff (Team NovaDrive · **IIT Madras RoadSoS 2026** · [brief](https://roadsafetyhackathon-six.vercel.app)).
 
 <a href="https://github.com/Stormynubee/Bogieflow"><img src="./assets/icons/rail.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>Bogieflow</strong></a> · Climate × vibration railway track-bed digital twin (**FAR AWAY 2026** Railways finalist · [live twin](https://bogieflow.vercel.app)).
-
-<a href="https://github.com/Stormynubee/retainiq-churnzero-26"><img src="./assets/icons/bank.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>RetainIQ</strong></a> · Causal, cost-aware churn retention engine (**ChurnZero 26, IIT Kharagpur**).
-
-<a href="https://github.com/Stormynubee/CrisisLens"><img src="./assets/icons/doc.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>CrisisLens</strong></a> · Split-pane crisis medical translator with Odia summaries (**USAII 2026**).
 
 </details>
 
