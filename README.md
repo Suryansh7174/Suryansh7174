@@ -2,6 +2,8 @@
 
 <p align="center">
   <a href="https://suryansh7174.github.io/"><strong>Portfolio</strong></a> ·
+  <a href="https://hydro-x-eight.vercel.app/"><strong>HYDRO-X</strong></a> ·
+  <a href="https://hydro-x-3d-model.vercel.app/"><strong>HYDRO-X 3D</strong></a> ·
   <a href="https://basics-app-deploy.vercel.app/"><strong>Evacuation Simulator</strong></a> ·
   <a href="https://suryansh7174.github.io/BASICs/"><strong>BASICs Assistant</strong></a> ·
   <a href="https://cyber-safe-teen-edition.vercel.app"><strong>CyberSafe</strong></a> ·
@@ -47,6 +49,10 @@ I'm **Suryansh Kabisatpathy**, a student engineer in **Dhenkanal, Odisha, India*
 <br/>
 
 <a href="https://github.com/Suryansh7174/Suryansh7174.github.io"><img src="./assets/icons/grid.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>Suryansh7174.github.io</strong></a> · Personal engineering portfolio on GitHub Pages ([live site](https://suryansh7174.github.io/)).
+
+<a href="https://github.com/Suryansh7174/hydro-x"><img src="./assets/icons/water.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>HYDRO-X</strong></a> · Zero-electricity terracotta + *Moringa oleifera* &amp; defatted Mahua bio-filter (`N = 30` bench cycles, ₹390 BOM, explicit Stage-1 non-potable boundary · [scientific dossier](https://hydro-x-eight.vercel.app/)).
+
+<a href="https://github.com/Suryansh7174/hydro-x-3d-model"><img src="./assets/icons/bench.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>HYDRO-X 3D Experiment Bench</strong></a> · Interactive Three.js PBR terracotta column cutaway &amp; Thomas/Langmuir solver ([live WebGL bench](https://hydro-x-3d-model.vercel.app/)).
 
 <a href="https://github.com/Suryansh7174/project_pi"><img src="./assets/icons/pi.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>PROJECT: π - The Vedic Rift</strong></a> · Seven-chapter interactive sci-fi story turning Vedic Mathematics sutras into puzzles ([play online](https://suryansh7174.github.io/project_pi/)).
 
