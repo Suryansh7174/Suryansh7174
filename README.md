@@ -52,7 +52,7 @@ I'm **Suryansh Kabisatpathy**, a student engineer in **Dhenkanal, Odisha, India*
 
 <a href="https://github.com/Suryansh7174/hydro-x"><img src="./assets/icons/water.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>HYDRO-X</strong></a> · Zero-electricity terracotta + *Moringa oleifera* &amp; defatted Mahua bio-filter (`N = 30` bench cycles, ₹390 BOM, explicit Stage-1 non-potable boundary · [scientific dossier](https://hydro-x-eight.vercel.app/)).
 
-<a href="https://github.com/Suryansh7174/hydro-x-3d-model"><img src="./assets/icons/bench.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>HYDRO-X 3D Experiment Bench</strong></a> · Interactive Three.js PBR terracotta column cutaway &amp; Thomas/Langmuir solver ([live WebGL bench](https://hydro-x-3d-model.vercel.app/)).
+<a href="https://github.com/Suryansh7174/hydro-x/tree/master/3d-bench"><img src="./assets/icons/bench.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>HYDRO-X 3D Experiment Bench</strong></a> · Interactive Three.js PBR terracotta column cutaway &amp; Thomas/Langmuir solver ([live WebGL bench](https://hydro-x-3d-model.vercel.app/)).
 
 <a href="https://github.com/Suryansh7174/project_pi"><img src="./assets/icons/pi.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>PROJECT: π - The Vedic Rift</strong></a> · Seven-chapter interactive sci-fi story turning Vedic Mathematics sutras into puzzles ([play online](https://suryansh7174.github.io/project_pi/)).
 
